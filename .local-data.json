@@ -1,0 +1,137 @@
+{
+  "users": [
+    {
+      "_id": "655d6b43229f7643e78a3767",
+      "name": "Niranjanadevi C",
+      "email": "niranjanadevi2514@gmail.com",
+      "password": "$2a$12$/O4lrcIQktEYezxFNdo9Ne9spP6Wa3reln26.5xw7DLQK31/QF6rG"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "52ed3656441e5948fb131120",
+      "user": "655d6b43229f7643e78a3767",
+      "title": "Plan weekly sprint priorities",
+      "description": "Pick the top 3 outcomes to finish before Friday and clear low-value meetings.",
+      "status": "done",
+      "priority": "high",
+      "category": "Work",
+      "dueDate": "2026-12-21T18:30:00.000Z",
+      "subtasks": [
+        {
+          "_id": "b67990fdc2b8528bb074aa53",
+          "title": "Review backlog items",
+          "completed": true
+        },
+        {
+          "_id": "a517461ee54d3fe6b3012ab2",
+          "title": "Estimate effort for top tasks",
+          "completed": false
+        },
+        {
+          "_id": "7db8585962fa20ab8dbe3906",
+          "title": "Share plan with team",
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-12-22T13:55:45.306Z",
+      "updatedAt": "2026-12-22T14:15:20.377Z"
+    },
+    {
+      "_id": "80908153d1b8a64e53bf8890",
+      "user": "655d6b43229f7643e78a3767",
+      "title": "Read 20 pages of design book",
+      "description": "Focus on typography hierarchy and spacing rhythm notes.",
+      "status": "done",
+      "priority": "medium",
+      "category": "Study",
+      "dueDate": "2026-12-23T18:30:00.000Z",
+      "subtasks": [
+        {
+          "_id": "14805fe126e5afb40d00ca47",
+          "title": "Bookmark key examples",
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-12-22T13:55:45.306Z",
+      "updatedAt": "2026-12-22T14:15:24.692Z"
+    },
+    {
+      "_id": "843a97054920865a45911de5",
+      "user": "655d6b43229f7643e78a3767",
+      "title": "Evening 30-minute walk",
+      "description": "Quick reset outdoors after wrapping up work.",
+      "status": "done",
+      "priority": "medium",
+      "category": "Health",
+      "dueDate": "2026-12-21T18:30:00.000Z",
+      "subtasks": [
+        {
+          "_id": "8f99bb632af7c8afe1dbecc6",
+          "title": "Block time on your calendar",
+          "completed": false
+        },
+        {
+          "_id": "303525402fc4a3034483966b",
+          "title": "Prepare gear / documents ahead of time",
+          "completed": false
+        },
+        {
+          "_id": "88af11bc70ec07ff06e293b3",
+          "title": "Complete session and log notes",
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-12-22T13:55:45.306Z",
+      "updatedAt": "2026-12-22T14:15:23.151Z"
+    },
+    {
+      "_id": "a4680bf66e0205616a368105",
+      "user": "655d6b43229f7643e78a3767",
+      "title": "Submit monthly expense receipts",
+      "description": "Upload PDF invoices for software subscriptions and travel.",
+      "status": "done",
+      "priority": "high",
+      "category": "Errands",
+      "dueDate": "2026-12-20T18:30:00.000Z",
+      "subtasks": [
+        {
+          "_id": "a8851dae000a6e1665d20cd1",
+          "title": "Download cloud hosting receipt",
+          "completed": true
+        },
+        {
+          "_id": "93bff79d86ef2471b1a6b5c9",
+          "title": "Attach PDFs to form",
+          "completed": false
+        }
+      ],
+      "createdAt": "2026-12-22T13:55:45.306Z",
+      "updatedAt": "2026-12-22T14:14:56.614Z"
+    },
+    {
+      "_id": "069e742fcd7dae4b9e3b6da8",
+      "user": "655d6b43229f7643e78a3767",
+      "title": "Organize desktop & downloads folder",
+      "description": "Archive old project zips and clean up screenshots.",
+      "status": "done",
+      "priority": "low",
+      "category": "Personal",
+      "dueDate": "2026-12-19T18:30:00.000Z",
+      "subtasks": [
+        {
+          "_id": "50cd48f4a97ba2e99f68eec9",
+          "title": "Group assets by project",
+          "completed": true
+        },
+        {
+          "_id": "fc5ddcd67eb52b44b6d59920",
+          "title": "Delete temporary installers",
+          "completed": true
+        }
+      ],
+      "createdAt": "2026-12-22T13:55:45.306Z",
+      "updatedAt": "2026-12-22T13:55:45.306Z"
+    }
+  ]
+}
